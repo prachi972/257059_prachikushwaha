@@ -1,0 +1,493 @@
+Below comment tag is used as an comment. This don't show output for comment purpose
+
+#this is comment
+""" for multil
+
+casting : is used to change the datatype iin python
+num= 5
+text= str(num)
+print(text)
+
+
+print(type(x))   to know whether it is int or float or
+
+\n for new line or to change line
+
+
+print("hello", end=" ")
+print("second")
+to get it in same line
+hello second
+
+
+
+print(5//4)
+
+_a = 10
+_1a = 10
+print(_a)
+print(_1a)
+
+
+
+x , y ,z = "a","b","c"
+
+
+x= 12
+y = "abcd"
+print(x,y)
+12 abcd
+
+
+two types of varible = global   local
+
+
+b = "elephant"
+print(b[4:8])
+>>>hant
+
+print(b[8 : : -1])
+tnahpele
+
+a= "abcde"
+print(a.upper())
+ABCDE
+
+print(a.replace("b", "v"))
+avcde
+
+
+
+print(a + " " +b)
+abcde LOWER
+print(a+b)
+abcdeLOWER
+print(a + "_" +b)
+abcde_lower
+print(a+"   "+b)
+
+
+
+
+
+FORMAT TAG  If you add the content of the other type inside the string
+a = 10
+print(f"your age is {a}")
+>>>your age is 10
+
+print(f"this is a floating value {a.2f}")
+>>>this is a floating value 10.00
+
+
+
+#Capitalize : This capitalize the first letter of the string
+txt = "hello world"
+x = txt.capitalize()
+print(x)
+
+
+#center : this will center the string with the given width
+x = txt.center(40)
+print(x)
+
+
+
+Boolean is a conditional statement
+
+
+
+
+y = a.islower()
+print(y)
+z = txt.islower()
+print(z)
+y = txt.isupper()
+print(y)
+
+
+
+print(7 > 4)
+print(10<5)
+
+
+#+ - / * // **
+x = 10
+y = 3
+print(x**y)
+
+
+** = exponent raise to the power
+
+
+
+
+#assignment operators
+#=, +=, -=, *=, /=
+#assignment operators
+#=, +=, -=, /=, *=, //=, %=, **=
+
+a= 12
+a += 5
+print(a)
+
+
+
+
+#comparsion operators
+#==, <=, >=, >, <, !=
+
+print(12==13)
+print(12!=13)
+>>>false
+>>>true
+
+
+
+
+#logical operators :  used to combine conditional statements
+#and, or, not
+
+print(12<15 and 15<20)
+print(12>15 and 15<20)
+#in AND both should be true then the output will be true
+
+print(12>15 or 15<20)
+true
+#in OR if one is true then the output will be true
+
+print(not(12<15 or 15<20))
+false
+#invertor
+
+
+
+bitwise operator??
+#bitwise operators : used to compare binary number
+# &, ~, <<, >>,^, | alt num lock on 124
+
+
+
+
+below 0 freezing
+0 to 10 very cold
+10 - 20 cold
+20 - 30 pleasant cold
+ 30-40 hot
+above 40 very hot
+
+
+
+
+#List : are used to store the multiple values in the single variable
+'''a = ["Rachit", "Vaihnavi", "aryan"]
+print(len(a))'''
+#tells us the lenght
+
+'''a=["uwu", "unu", "uvu", 12]
+print(type(a))'''
+#tells us datatype
+
+a=["uwu", "unu",'uvu' ]
+print()
+
+
+#TUPLES : are used to store the multiline values in the single variable but tuples are immutable
+
+OOPs in python (basics)
+is like a organised structure used to perform our code
+OOPs-object orientated programming
+class - is like a blueprint
+object- is like a real thing made from blueprint
+def?
+self?
+init?
+
+
+init - works as an COnstructor
+
+
+FOUR PILLARS OF OOPS:
+
+
+panda is a library of python
+for data manipulation and analysis
+
+
+
+**DBMS = DataBase management system
+definition-
+1. data should be in tabular form
+2. to manage/store so many data database is used
+3. to excess, to make changes, to manipulate data database is used
+4. data is stored in 
+* table format :rdms relational data management system  * Json format
+
+ when we use MySQL we use queries
+varchar = stored in string
+if we need spacing then we have to write it in round bracket (100)
+
+CREATE TABLE STUDENTS(
+  StudentID varchar(100),Age int, City varchar(100));
+
+5. Create = to create a new  data base
+6. table = creating data in tabular form
+
+now we enter the value:
+Insert Into Students Values(("x",19,"gurugram"),("c",12,"delhi"));
+ 
+{here student = database name}
+{"x",19,"gurugram" = row}
+{("x",19,"gurugram"),("c",12,"delhi") = column}
+
+
+CREATE TABLE STUDENTS (
+    name VARCHAR(100),Age INT,Planet VARCHAR(100));
+INSERT INTO STUDENTS (name, Age, Planet)
+VALUES ('x', 18, 'mars'),('y', 19, 'moon'),('z',17,'jupiter'),('c',10,'venus'),('b',19,'ww');
+SELECT * FROM STUDENTS;
+SELECT name from STUDENTS where name = 'x';
+DESC STUDENTS;  
+
+
+CREATE TABLE STUDENTS (
+    name VARCHAR(100),Age INT,Planet VARCHAR(100));
+INSERT INTO STUDENTS (name, Age, Planet)
+VALUES ('x', 18, 'mars'),('y', 19, 'moon'),('z',17,'jupiter'),('c',10,'venus'),('b',19,'ww');
+SELECT * FROM STUDENTS;
+SELECT name from STUDENTS;
+update STUDENTS set name = 'uwu' where Age = 10;
+
+
+CREATE TABLE STUDENTS (
+    name VARCHAR(100),Age INT,Planet VARCHAR(100));
+INSERT INTO STUDENTS (name, Age, Planet)
+VALUES ('x', 18, 'mars'),('y', 19, 'moon'),('z',17,'jupiter'),('c',10,'venus'),('b',19,'ww');
+SELECT * FROM STUDENTS;
+
+delete from STUDENTS where Age = 10;
+
+
+**DDL (Data Defination Language)
+-> to change the structure of data
+1) create
+2) ALTER - to change in the existing table
+3) DROP - Remove the DB
+4) Truncate - Remove the table
+CREATE – create tables or databases
+ALTER – modify existing table structure
+DROP – delete tables or databases
+TRUNCATE – delete all data quickly (keeps structure)
+RENAME – rename a table
+
+
+#DML (Data Manipulation Language)
+-> to change the data
+1) Select
+2) update
+3) insert
+4) delete
+INSERT – add new data
+UPDATE – modify existing data
+DELETE – remove data
+SELECT – view or retrieve data
+
+
+#NOW USING LOGICAL OPERATORS
+using AND*
+CREATE TABLE STUDENTS (
+    name VARCHAR(100),Age INT,Planet VARCHAR(100));
+INSERT INTO STUDENTS (name, Age, Planet)
+VALUES ('x', 18, 'mars'),('y', 19, 'moon'),('z',17,'jupiter'),('c',10,'venus'),('b',19,'ww');
+SELECT * FROM STUDENTS where Age >= 10 and Age <= 17 ;
+
+using OR*
+CREATE TABLE STUDENTS (
+    name VARCHAR(100),Age INT,Planet VARCHAR(100));
+INSERT INTO STUDENTS (name, Age, Planet)
+VALUES ('x', 18, 'mars'),('y', 19, 'moon'),('z',17,'jupiter'),('c',10,'venus'),('b',19,'ww');
+SELECT * FROM STUDENTS where Age >= 10 or Age <= 17 ;
+
+using NOT*
+CREATE TABLE STUDENTS (
+    name VARCHAR(100),Age INT,Planet VARCHAR(100));
+INSERT INTO STUDENTS (name, Age, Planet)
+VALUES ('x', 18, 'mars'),('y', 19, 'moon'),('z',17,'jupiter'),('c',10,'venus'),('b',19,'ww');
+SELECT * FROM STUDENTS where not Age >= 10 ;
+
+
+CREATE TABLE STUDENTS (
+    name VARCHAR(100),Age INT,Planet VARCHAR(100));
+INSERT INTO STUDENTS (name, Age, Planet)
+VALUES ('x', 18, 'mars'),('y', 19, 'moon'),('z',17,'jupiter'),('c',10,'venus'),('b',19,'ww');
+SELECT * FROM STUDENTS where not Age = 10 ;
+
+
+
+#TO GET THE DATA FOR CERTAIN NAME
+-- create
+CREATE TABLE EMPLOYEE (
+  empId int,
+  name varchar(15),
+  dept varchar(10)
+);
+
+-- insert
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (1, 'Clark', 'Sales');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (2, 'Dave', 'Accounting');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (3, 'Ava', 'Sales');
+
+-- fetch 
+SELECT * FROM EMPLOYEE where name like '%A';
+
+OUTPUT:
+empId       name            dept      
+----------- --------------- ----------
+          3 Ava             Sales     
+
+
+
+
+
+
+#TO GET THE DATA OF THOSE WHO HAVE SECOND LETTER A
+-- create
+CREATE TABLE EMPLOYEE (
+  empId int,
+  name varchar(15),
+  dept varchar(10)
+);
+
+-- insert
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (1, 'Clark', 'Sales');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (2, 'Dave', 'Accounting');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (3, 'Ava', 'Sales');
+
+-- fetch 
+SELECT * FROM EMPLOYEE where name like '_A%';
+
+Output:
+
+empId       name            dept      
+----------- --------------- ----------
+          2 Dave            Accounting
+
+
+
+
+
+#now the name order wise like a to z
+-- create
+CREATE TABLE EMPLOYEE (
+  empId int,
+  name varchar(15),
+  dept varchar(10)
+);
+
+-- insert
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (1, 'Clark', 'Sales');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (2, 'Dave', 'Accounting');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (3, 'Ava', 'Sales');
+
+-- fetch 
+SELECT * FROM EMPLOYEE where name like '_o%';
+select * FROM EMPLOYEE order by name;
+-- select * FROM EMPLOYEE limit 4;
+
+Output:
+
+empId       name            dept      
+----------- --------------- ----------
+empId       name            dept      
+----------- --------------- ----------
+          3 Ava             Sales     
+          1 Clark           Sales     
+          2 Dave            Accounting
+
+
+
+
+#now for descending order
+-- create
+CREATE TABLE EMPLOYEE (
+  empId int,
+  name varchar(15),
+  dept varchar(10)
+);
+
+-- insert
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (1, 'Clark', 'Sales');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (2, 'Dave', 'Accounting');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (3, 'Ava', 'Sales');
+
+-- fetch 
+SELECT * FROM EMPLOYEE where name like '_o%';
+select * FROM EMPLOYEE order by name  desc;
+-- select * FROM EMPLOYEE limit 4;
+
+Output:
+
+empId       name            dept      
+----------- --------------- ----------
+empId       name            dept      
+----------- --------------- ----------
+          2 Dave            Accounting
+          1 Clark           Sales     
+          3 Ava             Sales     
+
+
+
+
+#to make limit 
+-- create
+CREATE TABLE EMPLOYEE (
+  empId int,
+  name varchar(15),
+  dept varchar(10)
+);
+
+-- insert
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (1, 'Clark', 'Sales');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (2, 'Dave', 'Accounting');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (3, 'Ava', 'Sales');
+
+-- fetch 
+SELECT * FROM EMPLOYEE where name like '_o%';
+--select * FROM EMPLOYEE order by name  desc;
+ select * FROM EMPLOYEE limit 4;
+
+
+
+#FOR COUNTING
+-- create
+CREATE TABLE EMPLOYEE (
+  empId int,
+  name varchar(15),
+  dept varchar(10)
+);
+
+-- insert
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (1, 'Clark', 'Sales');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (2, 'Dave', 'Accounting');
+INSERT INTO EMPLOYEE(empId,name,dept) VALUES (3, 'Ava', 'Sales');
+
+-- fetch 
+--SELECT * FROM EMPLOYEE where name like '_o%';
+select * FROM EMPLOYEE order by name  desc;
+-- select * FROM EMPLOYEE limit 4;
+ 
+select count(*), avg(empid),min(empid) from EMPLOYEE;
+
+Output:
+
+empId       name            dept      
+----------- --------------- ----------
+          2 Dave            Accounting
+          1 Clark           Sales     
+          3 Ava             Sales     
+                                               
+----------- ----------- ----------- -----------
+          3           2           3           1
+
+
+
+
